@@ -1,5 +1,7 @@
 # Virtual environment
 venv/
+ENV/
+env/
 __pycache__/
 *.pyc
 
@@ -10,6 +12,15 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# TensorFlow / Keras caches
+# TensorFlow / Keras / model files
 *.h5
 *.keras
+*.ckpt
+*.pb
+
+# Logs, temporary files
+*.log
+*.tmp
+
+# VSCode settings (optional)
+.vscode/
